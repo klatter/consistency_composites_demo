@@ -1,0 +1,16 @@
+torch
+torchvision
+numpy
+pillow
+tqdm
+matplotlib
+seaborn
+pandas
+transformers
+diffusers
+accelerate
+safetensors
+lpips
+sentence-transformers
+jupyter
+ipykernel

@@ -1,0 +1,110 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS/Windows
+.DS_Store
+Thumbs.db
+
+# PyCharm
+*.iml
+*.ipr
+*.iws
+
+# Mypy / Cython
+.mypy_cache/
+cython_debug/
+
+# Secrets and local config
+.env.local
+.env.*.local
+secrets.env
+*.pem
+*.key
+
+# Notebook outputs
+*.nbconvert.ipynb
+
+# Logs
+logs/
+*.log
+
+# Data and generated outputs (ignore large/generated data by default)
+# data/
+# data/CUFS/
+# data/generated_faces/
+results/
+*.sqlite3
+*.db
+*.h5
+*.npz
+
+# If you want to track specific files inside data/, un-ignore them below.
+# Example: keep a README in data/ by adding:
+# !data/README.md
